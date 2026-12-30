@@ -10,7 +10,7 @@ import { ListingRow } from './listings-report';
 import { buildTrackedCsv, CsvRow } from './tracked-csv';
 import { applyFilters, applySort, ListParams, SortKey, StatusFilter, TrackedFilters } from './tracked-query';
 
-export const DEFAULT_MAX_TRACKED = 10_000;
+export const DEFAULT_MAX_TRACKED = 18_000;
 const DEFAULT_STALE_HOURS = 20;
 
 /** The data API returns at most 1,000 rows per request, however many match — so anything that needs "all of them" must page. */
