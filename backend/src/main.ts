@@ -29,7 +29,7 @@ async function bootstrap() {
   const app = await NestFactory.create(AppModule);
   const config = app.get(ConfigService);
 
- const frontendOrigin = 'https://buying-analysis-tool-1.onrender.com';
+ const frontendOrigin = 'https://amazon-intelligence-uk.onrender.com';
 
 app.enableCors({
   origin: frontendOrigin,
