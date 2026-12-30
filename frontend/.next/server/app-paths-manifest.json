@@ -1,0 +1,8 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/login/page": "app/login/page.js",
+  "/asin-analyzer/page": "app/asin-analyzer/page.js",
+  "/sourcing/page": "app/sourcing/page.js",
+  "/bulk-lookup/page": "app/bulk-lookup/page.js",
+  "/pricing-settings/page": "app/pricing-settings/page.js"
+}
