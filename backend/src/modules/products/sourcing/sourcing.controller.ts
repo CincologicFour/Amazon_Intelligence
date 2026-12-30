@@ -25,7 +25,7 @@ import { parseSourcingFile } from './sourcing-sheet';
 import { buildSearchRow, parseSearchCost } from './sourcing-search';
 import { SourcingJobsService } from './sourcing-jobs.service';
 
-export const SOURCING_MAX_ROWS = 200;
+export const SOURCING_MAX_ROWS = 2000;
 
 /**
  * Supplier-sheet sourcing check. Margin/postage/VAT/Prime/category rules come from
